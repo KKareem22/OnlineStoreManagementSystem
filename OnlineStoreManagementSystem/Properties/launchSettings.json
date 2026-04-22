@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "OnlineStoreManagementSystem": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
