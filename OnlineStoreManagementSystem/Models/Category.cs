@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace OnlineStoreManagementSystem.Models
+{
+    internal class Category
+    {
+        public int Id { get; set; }
+        public string Name { get; set; } = default!;
+        public string? Description { get; set; }
+        public ICollection<Product> Products { get; set; } = new HashSet<Product>();
+    }
+}
